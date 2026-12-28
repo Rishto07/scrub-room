@@ -1,5 +1,7 @@
 # PROJECT ODYSSEY — PHASE 08: SCRUBROOM — APEX REPORT
 
+> The [live ScrubRoom app](https://rishto07.github.io/scrub-room/) is deployed and [AOSSIE draft PR #1](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) is open. See [current submission status](REMAINING_BLOCKERS.md). The original Apex notes below describe the project at the time they were written.
+
 - **Version:** `v0.3.0-apex`
 - **Project Path:** `projects/Rishto07/scrub-room/`
 - **Target:** `AOSSIE-Org/Incubator-ProgressiveWebApps` (GSoC 2027 Official Idea **I1**)
@@ -58,8 +60,8 @@ ScrubRoom is a complete, offline-capable, zero-backend Progressive Web App combi
 
 **Folder:** `projects/Rishto07/scrub-room/`
 **Track:** AOSSIE GSoC 2027 — Idea I1 (LLM-powered web app)
-**Live Demo:** `[PENDING — add GitHub Pages URL after deployment]`
-**Demo Video:** `[PENDING — add install + offline + AI + screenshot video URL]`
+**Live Demo:** [live ScrubRoom app](https://rishto07.github.io/scrub-room/)
+**Demo Video:** Link to be added after publication approval.
 
 ### Problem
 Contributors sharing AI coding conversations (including AOSSIE `prompts/` submissions) and debugging screenshots routinely risk leaking API keys, credentials, local paths, emails, and internal project details.

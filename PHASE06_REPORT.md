@@ -1,5 +1,7 @@
 # PROJECT ODYSSEY — PHASE 06 REPORT: SCRUBROOM VISION
 
+> The [live ScrubRoom app](https://rishto07.github.io/scrub-room/) is deployed and [AOSSIE draft PR #1](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) is open. See [current submission status](REMAINING_BLOCKERS.md). The original Phase 06 notes below describe the project at the time they were written.
+
 ## 1. Executive Summary
 **ScrubRoom** (`projects/Rishto07/scrub-room/`) now combines **deterministic text redaction**, **three AI provider pathways (including distinct Browser NER and Browser LLM)**, and a **working Screenshot Privacy Workspace with lazy-loaded offline OCR (`tesseract.js`), interactive opaque masking, and permanent raster export**. All quality gates pass: `typecheck=0`, `lint=0`, **`33/33` Vitest tests**, production `build=0`, and **`8/8` Playwright desktop/mobile E2E, axe-core WCAG 2A/2AA, screenshot, XSS, zero-network, and offline Service Worker tests**.
 

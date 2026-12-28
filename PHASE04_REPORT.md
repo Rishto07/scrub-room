@@ -1,5 +1,7 @@
 # PROJECT ODYSSEY — PHASE 04 REPORT: SCRUBROOM GENESIS
 
+> The [live ScrubRoom app](https://rishto07.github.io/scrub-room/) is deployed and [AOSSIE draft PR #1](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) is open. See [current submission status](REMAINING_BLOCKERS.md). The original Phase 04 notes below describe the project at the time they were written.
+
 ## 1. Executive Summary
 **ScrubRoom** (`projects/Rishto07/ScrubRoom/`) is implemented as a working, verified, zero-backend, local-first Progressive Web App for sanitising AI coding conversations and exporting AOSSIE-compatible `prompts/` ZIP archives. All type checks, linting, unit/integration/benchmark tests, production builds, Playwright desktop & mobile E2E tests, WCAG 2A/2AA axe-core audits, XSS checks, zero-network checks, and true offline Service Worker reload tests **pass**.
 

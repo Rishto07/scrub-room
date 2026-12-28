@@ -1,13 +1,12 @@
-# Demo Recording Guide — ScrubRoom
+# ScrubRoom Explainer
 
-AOSSIE's `Incubator-ProgressiveWebApps` requires a short user-facing video showing the app being used in a browser, **including installation and offline use** (per `AOSSIE-Org/Info/Guides/Videos.md`).
+Follow the [AOSSIE video guidelines](https://github.com/AOSSIE-Org/Info/blob/main/Guides/Videos.md). Aim for 85–90 seconds, including the official intro and a closing card inviting viewers to star ScrubRoom and join AOSSIE Discord. Export a 1920×1080 H.264/AAC MP4 with clear English narration, readable synced subtitles, and at least 60% actual application footage.
 
-## Recommended 2–3 Minute Shot List
-1. **Intro & Install (0:00–0:25):** Open live ScrubRoom URL → show browser **Install PWA** button → launch standalone window.
-2. **Deterministic Transcript Flow (0:25–1:05):** Click *Load synthetic demo* → *Analyze transcript* → show clickable highlights, Undo/Redo, *Sanitised* preview (`[SECRET_001]`, `[CREDENTIAL_001]`).
-3. **Export AOSSIE `prompts/` ZIP (1:05–1:25):** Open *Export* → inspect `prompts/0001-prompt.md` → download & show verified archive.
-4. **Local AI Review (1:25–1:55):** Open *AI Review* → show clear distinction between **Rules Only**, **Browser NER (non-LLM)**, **Browser LLM (`Qwen2.5-0.5B`)**, **Local Ollama / xOllama**, and **Cloud BYOK** payload preview. Run live `xollama` (`phi4-mini:latest`) or consented Browser NER if desired.
-5. **Screenshot Privacy Workspace (1:55–2:25):** Switch to *Screenshots* → drop a synthetic terminal screenshot → draw manual opaque mask → toggle *Preview sanitised* → export clean PNG.
-6. **Offline Verification (2:25–2:45):** Turn DevTools → **Offline** (or disconnect Wi-Fi) → reload app → run synthetic demo analysis offline!
+- Show a synthetic conversation imported into the [live ScrubRoom app](https://rishto07.github.io/scrub-room/). Review and redact deterministic findings.
+- Run consented browser AI or a verified local provider. Keep the human review requirement visible.
+- Import a synthetic screenshot and show OCR, region review, and an opaque-mask export.
+- Download the sanitised ZIP and show the extracted `prompts/` directory.
+- Install the PWA and demonstrate a cached reload and deterministic review while offline.
+- Show the live app and project repository links.
 
-*Do not show real API keys, private chats, or local passwords in the recording.*
+Keep large video files outside the source tree. After publication approval, attach the MP4 to [AOSSIE draft PR #1](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) and link the resulting attachment in the project's README.

@@ -47,7 +47,11 @@ See [BENCHMARK_V2.md](BENCHMARK_V2.md):
 - `screenshots/desktop-ai-panel.png` & `screenshots/mobile-ai-panel.png` (captured & visually inspected; caught and fixed mobile header crowding by hiding Undo/Redo on `<640px`).
 - Plus refreshed `desktop-import.png`, `desktop-review.png`, `desktop-export.png`, `mobile-import.png`, `mobile-review.png`.
 
-## 9. Pending Human Actions Before Upstream PR
+## 9. Submission Status at the End of Phase 05
+
+**Current status:** The [live ScrubRoom app](https://rishto07.github.io/scrub-room/) is deployed. [AOSSIE draft PR #1](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) contains the signed agreement and reviewed transcript export. Browser NER and local xOllama subsequently passed live verification. The explainer link awaits publication approval. The list below records what was open when Phase 05 ended.
+
+### Historical Follow-ups
 - Install Ollama locally & pull a small model (e.g. `qwen2.5:7b` or `llama3.2:3b`) to run live Ollama inference verification.
 - Test one consented in-browser download of `Xenova/bert-base-NER` on Intel Arc / Chrome WebGPU.
 - Sign `CAA.md` manually (never signed on your behalf).

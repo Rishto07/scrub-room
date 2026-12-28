@@ -1,19 +1,23 @@
 # ScrubRoom
 
-A privacy-first, local-only Progressive Web App that helps developers prepare AI coding conversations for safe public sharing and open-source contributions.
+A privacy-first, local-first Progressive Web App that helps developers prepare AI coding conversations for safe public sharing and open-source contributions.
 
 ```text
 IMPORT → DETECT → REVIEW → REDACT → VALIDATE → EXPORT
 ```
 
-## Features (Phase 04)
+Open the [live ScrubRoom app](https://rishto07.github.io/scrub-room/) or follow the upstream contribution in [AOSSIE draft PR #1](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1).
+
+## Features
 
 - **Multi-format import:** Paste plain text, load a synthetic demo, drag-and-drop or upload `.txt`, `.md`, or documented JSON (`[{ role, content }]` or `{ messages: [...] }`).
 - **Deterministic local detection (Web Worker):** Detects private key blocks, cloud/DB connection URIs, API keys/tokens (GitHub, OpenAI/Anthropic, AWS, Google, Slack, Stripe, JWT), auth headers, env secret assignments, email addresses, international & Indian phone numbers, PAN/SSN/Aadhaar patterns, IPv4/IPv6 addresses, and user-specific Windows/Unix paths.
 - **Human review workspace:** 3-pane desktop layout + responsive mobile drawer, inline clickable highlights, accept/reject individual findings, accept by category, manual redaction from text selection, undo/redo, search/filter, keyboard shortcuts (`[`, `]`, `a`, `r`, `Ctrl+Z`, `Ctrl+Y`), light/dark themes.
 - **Session-consistent pseudonymisation:** Repeated identical values map to stable placeholders (`[EMAIL_001]`, `[SECRET_001]`, `[CREDENTIAL_001]`). Reverse maps remain strictly in RAM and are never exported.
 - **AOSSIE `prompts/` ZIP export:** Generates `prompts/0001-prompt.md`, `prompts/0002-response.md`, etc. with ordering validation, missing-response warnings, ZIP integrity re-verification, and sanitised Markdown export.
-- **Offline PWA:** Pre-caches the entire static app shell via service worker (`vite.config.ts` build-time manifest injection). Never caches imported user documents.
+- **Optional AI review:** Browser models and local Ollama can suggest additional findings for human review. Cloud BYOK requires explicit consent and shows the pre-redacted payload before sending it.
+- **Screenshot redaction:** Run OCR, review detected regions, and export a copy with opaque pixel masks.
+- **Offline PWA:** The service worker precaches the app shell and deterministic review tools. Optional models and OCR resources may require a first-use download. Imported documents are excluded from the service worker cache.
 
 ## Stack Choice (Incubator Deviation Note)
 
@@ -27,7 +31,9 @@ AOSSIE's incubator README prefers SvelteKit static adapter as a non-binding pref
 - Mobile Import: `screenshots/mobile-import.png`
 - Mobile Review: `screenshots/mobile-review.png`
 
-*Demo video and live GitHub Pages deployment are pending Phase 05 / submission approval — not fabricated here.*
+## Demonstration
+
+The [live ScrubRoom app](https://rishto07.github.io/scrub-room/) is deployed from this mirror. See the [GitHub Pages deployment run](https://github.com/Rishto07/scrub-room/actions/runs/51387447141). The explainer link will be added after publication approval.
 
 ## Run Locally
 
@@ -44,4 +50,4 @@ npm run test:e2e     # Playwright desktop + mobile + axe + offline tests
 ## License & Submission Status
 
 - Licensed under **GPL-3.0-only** to match `AOSSIE-Org/Incubator-ProgressiveWebApps`.
-- **Pending before upstream PR:** Signed `CAA.md` (must be signed manually by the human contributor), full exported `prompts/` transcript sequence, demo video, and optional folder-name confirmation (`ScrubRoom` vs lowercase `scrub-room`).
+- [AOSSIE draft PR #1](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) includes the signed contributor agreement and reviewed `prompts/` sequence under `projects/Rishto07/scrub-room/`.

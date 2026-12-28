@@ -1,11 +1,10 @@
-# Transcript Audit — ScrubRoom (Phase 06)
+# Transcript Audit — ScrubRoom
 
-- **Requirement:** AOSSIE `Incubator-ProgressiveWebApps` requires sequential `prompts/0001-prompt.md`, `prompts/0002-response.md`, ... containing authentic, redacted user-facing prompts and AI responses.
-- **Current Status:** `prompts/README.md` documents the manual export workflow. **Zero fabricated prompt/response files have been created.**
-- **Available Conversations:** This Antigravity session (Phases 02–06) exists in the user's host IDE UI.
-- **Why Not Auto-Exported:** Extracting raw internal logs programmatically would risk bundling private system instructions, hidden reasoning, or unrelated metadata, which AOSSIE's rules and Phase 06 explicitly forbid.
-- **Recovery Steps (Before Opening Upstream PR):**
-  1. Export only the **user-facing prompts and assistant responses** from Phases 04–06 via the IDE UI.
-  2. Import them directly into **ScrubRoom** (`Transcripts` tab) to strip local paths (`C:\Users\...`), emails, and tokens.
-  3. Export `scrubroom-prompts.zip` and extract strictly `prompts/NNNN-(prompt|response).md` into this repository's `prompts/` directory.
-  4. Manually review every file for completeness and absence of secrets before signing `CAA.md`.
+The [existing AOSSIE draft PR](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) documents the submitted 39-file `prompts/` sequence. It contains authentic user-facing prompts and responses with local usernames redacted. The explainer uses a separate synthetic fixture.
+
+## Reviewing future exports
+
+1. Export only user-facing prompts and assistant responses from the conversation UI.
+2. Import them into ScrubRoom, review every finding, and manually redact any private information that the tools missed.
+3. Export the ZIP and extract `prompts/NNNN-(prompt|response).md` into the project folder.
+4. Review the extracted files for ordering, completeness, and privacy before submitting them.

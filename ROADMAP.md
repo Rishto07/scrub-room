@@ -1,5 +1,7 @@
 # Roadmap — ScrubRoom
 
+> The [live ScrubRoom app](https://rishto07.github.io/scrub-room/) is deployed and [AOSSIE draft PR #1](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) is open. See [current submission status](REMAINING_BLOCKERS.md). The original Roadmap notes below describe the project at the time they were written.
+
 ## Phase 04 — Genesis (Complete)
 - Deterministic local detection engine + Web Worker
 - Multi-format import (`.txt`, `.md`, documented JSON, paste, drag-and-drop)
