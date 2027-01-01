@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ExternalLink, Share2, X } from 'lucide-react';
 
 interface FooterProps {
@@ -8,6 +8,15 @@ interface FooterProps {
 
 export function Footer({ onOpenPrivacy, onNotify }: FooterProps) {
   const [termsOpen, setTermsOpen] = useState(false);
+
+  useEffect(() => {
+    if (!termsOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setTermsOpen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [termsOpen]);
 
   const handleShare = async () => {
     const shareData = {
@@ -31,17 +40,24 @@ export function Footer({ onOpenPrivacy, onNotify }: FooterProps) {
     <>
       <footer className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] bg-[var(--surface)] px-4 py-2 text-[11px] text-[var(--text-muted)]">
         <div className="flex flex-wrap items-center gap-3">
-          <span>
-            Built for{' '}
-            <a
-              href="https://aossie.org/"
-              target="_blank"
-              rel="noreferrer"
-              className="font-medium text-[var(--text)] underline-offset-2 hover:underline"
-            >
-              AOSSIE
-            </a>{' '}
-            · GPL-3.0
+          <span className="inline-flex items-center gap-1.5">
+            <img
+              src="./aossie-logo.svg"
+              alt="AOSSIE logo"
+              className="h-4 w-4 shrink-0"
+            />
+            <span>
+              Built for{' '}
+              <a
+                href="https://aossie.org/"
+                target="_blank"
+                rel="noreferrer"
+                className="font-medium text-[var(--text)] underline-offset-2 hover:underline"
+              >
+                AOSSIE
+              </a>{' '}
+              · GPL-3.0 · <span className="font-mono-doc opacity-80">v0.1.0</span>
+            </span>
           </span>
           <button
             type="button"
@@ -72,9 +88,10 @@ export function Footer({ onOpenPrivacy, onNotify }: FooterProps) {
             href="https://aossie.org/"
             target="_blank"
             rel="noreferrer"
+            aria-label="Donate to AOSSIE"
             className="inline-flex items-center gap-1 hover:text-[var(--text)]"
           >
-            Support AOSSIE
+            Donate
             <ExternalLink className="h-3 w-3" aria-hidden="true" />
           </a>
         </div>

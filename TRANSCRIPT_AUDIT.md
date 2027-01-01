@@ -1,10 +1,8 @@
 # Transcript Audit — ScrubRoom
 
-The [existing AOSSIE draft PR](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) documents the submitted 39-file `prompts/` sequence. It contains authentic user-facing prompts and responses with local usernames redacted. The explainer uses a separate synthetic fixture.
-
-## Reviewing future exports
-
-1. Export only user-facing prompts and assistant responses from the conversation UI.
-2. Import them into ScrubRoom, review every finding, and manually redact any private information that the tools missed.
-3. Export the ZIP and extract `prompts/NNNN-(prompt|response).md` into the project folder.
-4. Review the extracted files for ordering, completeness, and privacy before submitting them.
+- **Requirement:** AOSSIE `Incubator-ProgressiveWebApps` requires sequential `prompts/0001-prompt.md`, `prompts/0002-response.md`, ... containing authentic, redacted user-facing prompts and AI responses.
+- **Current Status:** **39 redacted prompt/response files** (`0001-prompt.md` through `0039-prompt.md`) are present in [`prompts/`](prompts/README.md), with local filesystem usernames redacted to `<user>`.
+- **Known Formatting Notes:**
+  - Some turns contain consecutive `*-response.md` files from multi-step assistant updates.
+  - Sequence currently ends at `0039-prompt.md`.
+- **Redaction Policy:** Private system instructions, hidden reasoning traces, API keys, and local usernames were excluded prior to committing.

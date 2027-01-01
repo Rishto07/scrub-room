@@ -1,7 +1,5 @@
 # PROJECT ODYSSEY — FINAL OMEGA REPORT: SCRUBROOM
 
-> The [live ScrubRoom app](https://rishto07.github.io/scrub-room/) is deployed and [AOSSIE draft PR #1](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) is open. See [current submission status](REMAINING_BLOCKERS.md). The original Final Omega notes below describe the project at the time they were written.
-
 - **Project:** `ScrubRoom` (`projects/Rishto07/scrub-room/`)
 - **Version:** `v0.3.0-omega`
 - **Target:** `AOSSIE-Org/Incubator-ProgressiveWebApps` (GSoC 2027 Official Idea **I1**)

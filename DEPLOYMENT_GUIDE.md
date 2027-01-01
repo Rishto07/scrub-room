@@ -2,10 +2,6 @@
 
 ScrubRoom is built as a **zero-backend static PWA** with `base: './'` in `vite.config.ts`, so it works cleanly both at domain root (`/`) and in GitHub Pages subdirectories (`/scrub-room/`).
 
-## Current Deployment
-
-The [live ScrubRoom app](https://rishto07.github.io/scrub-room/) is deployed by [the Pages workflow](.github/workflows/pages.yml) in this standalone mirror. See the [GitHub Pages deployment run](https://github.com/Rishto07/scrub-room/actions/runs/51387447141).
-
 ## Build Locally
 ```bash
 npm install

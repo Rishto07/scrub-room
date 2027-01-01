@@ -1,7 +1,5 @@
 # PROJECT ODYSSEY — PHASE 07 REPORT: SENTINEL OMEGA
 
-> The [live ScrubRoom app](https://rishto07.github.io/scrub-room/) is deployed and [AOSSIE draft PR #1](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) is open. See [current submission status](REMAINING_BLOCKERS.md). The original Phase 07 notes below describe the project at the time they were written.
-
 ## 1. Executive Summary
 **ScrubRoom (`v0.3.0-rc1`)** is a **verified, zero-backend, offline-capable Release Candidate** inside `projects/Rishto07/scrub-room/`. In Phase 07 we identified that this host runs **`xollama` (`0.40.22-xollama.1`) on `127.0.0.1:22434`** (not standard `ollama.exe` on `11434`), diagnosed an **Intel Arc B390 Vulkan probe crash (`signal 11`)**, executed **real live `phi4-mini:latest` inference on CPU (`12,654 ms`, valid JSON output)**, added **CSP + UI preset support for xOllama (`:22434`)**, and passed **every automated quality gate** (`typecheck=0`, `lint=0`, `33/33` Vitest, `build=0`, `8/8` Playwright E2E/a11y/offline).
 

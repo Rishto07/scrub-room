@@ -1,7 +1,5 @@
 # Release Candidate Summary — ScrubRoom `v0.3.0-rc1`
 
-> The [live ScrubRoom app](https://rishto07.github.io/scrub-room/) is deployed and [AOSSIE draft PR #1](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps/pull/1) is open. See [current submission status](REMAINING_BLOCKERS.md). The original Release candidate notes below describe the project at the time they were written.
-
 - **Target:** `AOSSIE-Org/Incubator-ProgressiveWebApps` → `projects/Rishto07/scrub-room/` (Idea I1)
 - **Date:** `2026-12-23`
 - **License:** `GPL-3.0-only`
